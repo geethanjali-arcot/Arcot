@@ -371,12 +371,90 @@ export default function Navbar() {
               </Link>
             </li>
 
-            <li>
-              <Link to="#" className="hover:text-white/80">
-                Applications
-              </Link>
-            </li>
+           {/* APPLICATIONS */}
+<li className="group">
+  <button className="flex items-center gap-1 hover:text-white/80">
+    APPLICATIONS <ChevronDown size={12} />
+  </button>
 
+  <div className="invisible absolute left-0 top-full w-full bg-black px-9 py-4 opacity-0 transition group-hover:visible group-hover:opacity-100">
+    <div className="mx-auto max-w-[1350px]">
+
+      <div className="mb-3 h-[2px] w-10 bg-white/80" />
+
+      <div className="grid grid-cols-5 gap-10">
+
+        {/* ENERGY */}
+        <div>
+          <h6 className="mb-4 text-[10px] uppercase tracking-[3px] text-white">
+            Energy
+          </h6>
+          <ul className="space-y-3 text-[9px] tracking-[2px] text-white/90">
+            <li><Link to="/applications/solar">Solar</Link></li>
+            <li><Link to="/applications/wind">Wind</Link></li>
+            <li><Link to="/applications/biomass">Biomass</Link></li>
+            <li><Link to="/applications/hydel">Hydel</Link></li>
+          </ul>
+        </div>
+
+        {/* POWER */}
+        <div>
+          <h6 className="mb-4 text-[10px] uppercase tracking-[3px] text-white">
+            Power
+          </h6>
+          <ul className="space-y-3 text-[9px] tracking-[2px] text-white/90">
+            <li><Link to="/applications/transmission">Transmission</Link></li>
+            <li><Link to="/applications/distribution">Distribution</Link></li>
+            <li><Link to="/applications/control-panels">Control Panels</Link></li>
+            <li><Link to="/applications/panel-boards">Panel Boards</Link></li>
+          </ul>
+        </div>
+
+        {/* LIGHTING */}
+        <div>
+          <h6 className="mb-4 text-[10px] uppercase tracking-[3px] text-white">
+            Lighting
+          </h6>
+          <ul className="space-y-3 text-[9px] tracking-[2px] text-white/90">
+            <li><Link to="/applications/residential">Residential</Link></li>
+            <li><Link to="/applications/commercial">Commercial</Link></li>
+            <li><Link to="/applications/industrial">Industrial</Link></li>
+            <li><Link to="/applications/outdoor">Outdoor Lighting</Link></li>
+          </ul>
+        </div>
+
+        {/* AUTOMATION */}
+        <div>
+          <h6 className="mb-4 text-[10px] uppercase tracking-[3px] text-white">
+            Automation
+          </h6>
+          <ul className="space-y-3 text-[9px] tracking-[2px] text-white/90">
+            <li><Link to="/applications/home">Residential</Link></li>
+            <li><Link to="/applications/commercial">Commercial</Link></li>
+            <li><Link to="/applications/industrial">Industrial</Link></li>
+            <li><Link to="/applications/hospital">Hospital</Link></li>
+            <li><Link to="/applications/hotel">Hotel</Link></li>
+          </ul>
+        </div>
+
+        {/* R&D */}
+        <div>
+          <h6 className="mb-4 text-[10px] uppercase tracking-[3px] text-white">
+            R & D
+          </h6>
+          <ul className="space-y-3 text-[9px] tracking-[2px] text-white/90">
+            <li><Link to="/applications/smart-pole">Smart Pole</Link></li>
+            <li><Link to="/applications/smart-bollard">Smart Bollard</Link></li>
+            <li><Link to="/applications/smart-conference">Smart Conference</Link></li>
+            <li><Link to="/applications/smart-bar">Smart Bar Counter</Link></li>
+            <li><Link to="/applications/smart-window">Smart Window AC</Link></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</li>
             <li>
               <Link to="/contact" className="hover:text-white/80">
                 Contact
